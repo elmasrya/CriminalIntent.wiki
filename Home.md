@@ -1,5 +1,5 @@
 
-<img src="logo.png" alt="Drawing" style="width: 200px;"/>
+![GitHub Logo](logo.png) 
 
 
 # Welcome to the CriminalIntent wiki!
